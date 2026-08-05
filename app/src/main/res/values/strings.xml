@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">JejakKarbonKu GGF</string>
+    <string name="title_activity_main">JejakKarbonKu GGF</string>
+    <string name="package_name">com.ggf.jejakkarbon</string>
+    <string name="custom_url_scheme">com.ggf.jejakkarbon</string>
+</resources>
